@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Portifólio Luana</title>
+</head>
+<body>
+    <div class="particulas"></div>
+
+    <nav class="navegacao">
+        <ul class="menu">
+            <li >
+                <a href="#inicio" class="menu-link">Início</a>
+            </li>
+            <li >
+                <a href="#sobre" class="menu-link">Sobre</a>
+            </li>
+            <li >
+                <a href="#projetos" class="menu-link">Projetos</a>
+            </li>
+            <li>
+                <a href="#contatos" class="menu-link">Contatos</a>
+            </li>
+        </ul>
+    </nav>
+
+    <main id="inicio" class="cabecalho">
+
+            <img src="img/perfil.jpg" alt="Foto-perfil" class="Foto-perfil">
+            <div class="nome">
+                <h1>Luana Arruda</h1>
+            </div>
+            <p class="cabecalho-subtitulo">Estudante de Programação</p>
+
+    </main>
+
+    <section id="sobre" class="sobre">
+        <h2 class="sobre-titulo">Sobre Mim</h2>
+        <div class="sobre-caixa">
+            <p class="sobre-paragrafo">Sou estudante iniciante em programação e estou dando meus primeiros passos no mundo da tecnologia. Tenho aprendido conceitos básicos de linguagens como HTML, CSS e Python, e estou sempre buscando praticar com pequenos projetos para desenvolver minhas habilidades. Meu objetivo é evoluir constantemente, entendendo cada vez mais sobre lógica de programação e criação de aplicações úteis e criativas.</p>
+        </div>
+
+    </section>
+
+    <section class="icones">
+        <img src="img/icon-html-48.png" alt="HTML">
+        <img src="img/icons-css-48.png" alt="CSS">
+        <img src="img/icons8-python-48.png" alt="PYTHON">
+    </section>
+
+    <section id="projetos" class="projetos"> 
+        <h2 class="projetos-titulo">Meus Projetos</h2>
+
+        <div class="projetos-caixa">
+            <div class="projetos-card">
+                <a href="https://luarrudinha.github.io/Cobertura-ampla-de-localiza-o/">
+                <img src="img/projeto_landingpage.png" alt="Landing Page" class="projetos-img"></a>
+                <div class="caixa-txt-projetos">
+                    <div class="">
+                        <h3 class="info-projetos">Cobertura ampla de localização</h3>
+                        <p class="paragrafo-projetos">Esta é uma página desenvolvida como parte de um treinamento de front-end, com foco no visual de um site de mobilidade urbana. O objetivo foi praticar a criação de layouts modernos e responsivos utilizando HTML e CSS..</p>
+                    </div>
+                </div>
+            </div>
+
+             <div class="projetos-card">
+                <a href="https://github.com/Luarrudinha/mesclar_pdf">
+                    <img src="img/python_automação.png" alt="Automação Pyhton" class="projetos-img"></a>
+                <div class="caixa-txt-projetos">
+                    <div>
+                        <h3 class="info-projetos">Automação em Python</h3>
+                        <p class="paragrafo-projetos">Este script em Python foi desenvolvido para treinar automação com arquivos. Ele utiliza a biblioteca PyPDF2 para juntar automaticamente todos e gerar um único documento final </p>
+                    </div>
+                </div>
+            </div>
+            
+
+        </div>
+
+    </section>
+
+    <section id="contatos" class="contatos">
+        <h2 class="contatos-titulo">Entre em Contato</h2>
+
+        <form class="formulario-contato" id="formulario" onsubmit="enviarWhats(event)">
+
+            <div class="grupo-form">
+                <input placeholder="Nome" class="campo-form" id="nome">
+            </div>
+
+            <div class="grupo-form">
+                <textarea class="campo-form" placeholder="Digite sua mensagem"></textarea>
+            </div>
+            
+            <button type="submit" class="botao-form" rows="6" id="mensagem">Enviar Whatsapp</button>
+        </form>
+
+    </section>
+
+    <script>
+         function enviarWhats(event){
+             event.preventDefault()
+           
+
+        const nome = document.getElementById('nome').value;
+        const mensagem = document.getElementById('mensagem').value;
+        const telefone = '5512992497477';
+
+        const texto = `Olá! Me chamo ${nome}, ${mensagem}`
+        const msgFormatada = encodeURIComponent(texto)
+
+        const url= `https://wa.me/5512992497477?text=${msgFormatada}`
+
+        console.log(url)
+
+        window.open(url, '_blank')
+         }
+
+    </script>
+
+    <footer class="links">
+        <a href="https://www.instagram.com/luana_arrudinha/" target="_blank">
+            <img src="img/icons8-instagram-40.png" alt="">
+        </a>
+        <a href="https://github.com/Luarrudinha" target="_blank">
+            <img src="img/icons8-github-40.png" alt="">
+        </a>
+        <a href="https://www.linkedin.com/in/luana-arruda-635570268/" target="_blank">
+            <img src="img/icons8-linkedin-40.png" alt="">
+        </a>
+    </footer>
+
+
+</body>
+</html>
